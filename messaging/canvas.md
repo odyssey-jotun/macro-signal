@@ -1,6 +1,6 @@
-# Macro Signal Messaging Canvas
+# lAIzy Trade Messaging Canvas
 
-- Campaign: Macro Signal launch
+- Campaign: lAIzy Trade launch
 - Start date: November 2026
 - Lead generator: [The Free Economic Report Guide](https://odyssey-jotun.github.io/macro-signal/guide.html)
 - Direct call to action: Sign Up Free
@@ -23,7 +23,7 @@ Every line on this page has to pass all four.
 | --- | --- |
 | Problem | Have you ever seen a headline about inflation or interest rates and wondered what it means for your money? |
 | Empathy | I used to miss every big economic report, because they come out at 8:30 in the morning, in the middle of class. |
-| Answer | So I'm building Macro Signal, an AI that reads the four reports that move the economy and explains each one in plain English. |
+| Answer | So I'm building lAIzy Trade, an AI that reads the four reports that move the economy and explains each one in plain English. |
 | Change | You become an investor who understands the economic news. |
 | End result | The next time a headline hits, you know what it means for your money. |
 
@@ -55,7 +55,7 @@ Two buttons, worded the same way on every page, post, email and video.
 | | Direct | Transitional |
 | --- | --- | --- |
 | Button | **Sign Up Free** | **Download the Free Report Guide** |
-| What the reader gets | Macro Signal: the AI's plain-English read of each of the four reports, emailed the day it comes out, with the trade it made on a paper account and its reason | A one-page guide to the four reports: what each measures, who publishes it, when it comes out |
+| What the reader gets | lAIzy Trade: the AI's plain-English read of each of the four reports, emailed the day it comes out, with the trade it made on a paper account and its reason | A one-page guide to the four reports: what each measures, who publishes it, when it comes out |
 | Who it's for | Readers ready to use the product | Readers who aren't ready yet |
 | Where it goes | Top right of every page in its own color, under the hero headline, the plan, the closing banner, every email, every bio | The plan's first step, the guide page, every teaser post |
 
@@ -81,7 +81,7 @@ Curiosity earns attention. Enlightenment builds trust over time. Commitment asks
 | --- | --- | --- |
 | The Free Economic Report Guide | [guide.html](https://odyssey-jotun.github.io/macro-signal/guide.html) and a one-page PDF | Live |
 | Research page | [research.html](https://odyssey-jotun.github.io/macro-signal/research.html) | Live |
-| Weekly build updates | [updates.html](https://odyssey-jotun.github.io/macro-signal/updates.html) | Page live, first update in November |
+| Weekly build updates | [updates.html](https://odyssey-jotun.github.io/macro-signal/updates.html) | Live: first update posted Dec 12 (Julian's Dec 6 report) |
 | 60-second video script | YouTube, Instagram, the site | [Written](curiosity.md#60-second-video-script) |
 | Six-email nurture series | Weekly, after the sales series | [Written](emails.md#nurture-series) |
 
@@ -90,7 +90,7 @@ Curiosity earns attention. Enlightenment builds trust over time. Commitment asks
 | Asset | Where | Status |
 | --- | --- | --- |
 | Five-email sales series | Sent over eight days after a guide download | [Written](emails.md#sales-series) |
-| Sign Up Free page | The signup form for Macro Signal | Waits on an email tool |
+| Sign Up Free page | The signup form for lAIzy Trade | Waits on an email tool |
 | Welcome email | What a reader receives after signing up, and when the first read arrives | Later |
 | Paper-trading dashboard | Every read and paper trade with its reason, for subscribers to check the record | Opens when version one works |
 
@@ -102,6 +102,6 @@ Curiosity earns attention. Enlightenment builds trust over time. Commitment asks
 
 ## Guardrails
 
-Macro Signal is a student project. Every asset says the AI trades a paper account with no real money, and none of them tell a reader to buy or sell anything. The short disclaimer goes at the bottom of every email and post:
+lAIzy Trade is a student project. Every asset says the AI trades a paper account with no real money, and none of them tell a reader to buy or sell anything. The short disclaimer goes at the bottom of every email and post:
 
 > Student project. Paper trading only, with no real money. Nothing here is investment advice.

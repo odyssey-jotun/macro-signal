@@ -4,13 +4,13 @@ Two series, both in my voice, both repeating the soundbites from the [Messaging 
 
 Every email has one call to action, a button that says **Sign Up Free**. Signing up means the AI's plain-English read of each of the four reports, emailed the day it comes out, with the trade it made on a paper account and its reason.
 
-- **Sales series:** five emails over eight days, starting the moment someone downloads the free report guide. Each one asks for the same thing: sign up free for Macro Signal.
+- **Sales series:** five emails over eight days, starting the moment someone downloads the free report guide. Each one asks for the same thing: sign up free for lAIzy Trade.
 - **Nurture series:** six emails, one a week, after the sales series ends. Each one teaches one useful thing and ends with the same button.
 
 Every email ends with the same footer:
 
 > Julian Sassoon  
-> Macro Signal: Deep economics made instant.  
+> lAIzy Trade: Deep economics made instant.  
 >
 > Student project. Paper trading only, with no real money. Nothing here is investment advice. Unsubscribe anytime.
 
@@ -43,7 +43,7 @@ I used to miss every one of them, because they came out during class.
 
 So I'm building an AI that reads the four reports that move the economy the day they come out and explains each one in plain English. It also makes a trade on a paper account with no real money, and it writes down why.
 
-That's Macro Signal. Sign up free, and the AI's read of each report lands in your inbox the day it comes out.
+That's lAIzy Trade. Sign up free, and the AI's read of each report lands in your inbox the day it comes out.
 
 [Sign Up Free]
 
@@ -79,7 +79,7 @@ Hey,
 
 No. The AI only trades a paper account with no real money, and it only trades for me. It doesn't place trades for anyone else, and it doesn't tell anyone what to buy or sell.
 
-Macro Signal is there for you to learn from. You see the report, the AI's read and its reasoning. Then you decide what the news means for your own money.
+lAIzy Trade is there for you to learn from. You see the report, the AI's read and its reasoning. Then you decide what the news means for your own money.
 
 Paper results are hypothetical. They leave out real fees and slippage, and they can't predict future returns. I'll say that every time I post one.
 
@@ -100,7 +100,7 @@ Two researchers studied 66,465 households at a discount brokerage from 1991 to 1
 
 A headline is somebody's quick take on a report. The report itself is the data. The guide you downloaded shows where each one comes from, and the AI reads the data straight from the source.
 
-If you're tired of guessing what the economic news means, signing up for Macro Signal is the right decision. It's free. Will you sign up today?
+If you're tired of guessing what the economic news means, signing up for lAIzy Trade is the right decision. It's free. Will you sign up today?
 
 [Sign Up Free]
 
@@ -123,7 +123,7 @@ The Bureau of Labor Statistics publishes it monthly, around the middle of the mo
 
 It matters for your money because when prices rise quickly, the Federal Reserve can keep interest rates higher for longer. That reaches mortgages, car loans and savings accounts.
 
-Macro Signal emails you the AI's read of every CPI report the day it comes out.
+lAIzy Trade emails you the AI's read of every CPI report the day it comes out.
 
 [Sign Up Free]
 
@@ -142,7 +142,7 @@ Here's the part many people miss. The Bureau of Labor Statistics revises the two
 
 So when you see a big jobs headline, check the revisions too.
 
-Macro Signal reads the revisions along with the new number and emails you both.
+lAIzy Trade reads the revisions along with the new number and emails you both.
 
 [Sign Up Free]
 
@@ -159,7 +159,7 @@ Someone counts as unemployed if they want a job, are looking for one and don't h
 
 The unemployment rate comes out in the same report as payroll jobs, usually the first Friday of the month. The Federal Reserve's job is to keep prices stable and employment high, so it watches this number closely.
 
-Macro Signal emails you the AI's read of every jobs report the day it comes out.
+lAIzy Trade emails you the AI's read of every jobs report the day it comes out.
 
 [Sign Up Free]
 
@@ -176,7 +176,7 @@ Eight times a year, the Federal Reserve meets and announces a decision at 2:00 p
 
 That one rate ripples out to the rates on mortgages, car loans, credit cards and savings accounts. When it moves, borrowing and saving change for everyone.
 
-Macro Signal emails you the AI's read of every Fed decision the afternoon it's announced.
+lAIzy Trade emails you the AI's read of every Fed decision the afternoon it's announced.
 
 [Sign Up Free]
 
@@ -195,7 +195,7 @@ More information made the decision harder, and some people skipped it altogether
 
 That's why the guide covers only four reports. They're the ones the AI reads first, and they're enough to follow what the economy is doing.
 
-Macro Signal reads those four for you and emails what each one says.
+lAIzy Trade reads those four for you and emails what each one says.
 
 [Sign Up Free]
 
@@ -214,7 +214,7 @@ Researchers looked at the stocks Robinhood users piled into each day. Over the n
 
 The four reports in your guide come out on a schedule. You can know the dates ahead of time and read the data yourself, the same day.
 
-Macro Signal emails you the AI's read the day each report comes out.
+lAIzy Trade emails you the AI's read the day each report comes out.
 
 [Sign Up Free]
 

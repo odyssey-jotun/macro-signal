@@ -12,7 +12,7 @@ import os
 import re
 
 # ---------------------------------------------------------------- settings
-SITE_NAME = "Macro Signal"  # working name until Julian picks one
+SITE_NAME = "lAIzy Trade"  # Julian's name, picked 2026-12-12 (said "L-AI-ZY Trade")
 AUTHOR = "Julian Sassoon"
 SITE = "https://odyssey-jotun.github.io/macro-signal/"
 TODAY = "2026-11-01"
@@ -156,10 +156,9 @@ PAGES = [("index.html", "Home"), ("guide.html", "Report Guide"), ("research.html
 
 
 def wordmark():
-    words = SITE_NAME.split()
-    if len(words) > 1:
-        return f'<span>{" ".join(words[:-1])} <span class="last">{words[-1]}</span></span>'
-    return f"<span>{SITE_NAME}</span>"
+    # The "AI" inside lAIzy gets the signal green.
+    green = '<span class="last">AI</span>'
+    return "<span>" + SITE_NAME.replace("AI", green, 1) + "</span>"
 
 
 def nav(current):

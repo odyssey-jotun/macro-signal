@@ -16,7 +16,7 @@ For when someone asks what I'm working on. Thirty seconds, memorized.
 
 **LinkedIn headline**
 
-> Building Macro Signal: an AI that reads the economic reports and explains them in plain English
+> Building lAIzy Trade: an AI that reads the economic reports and explains them in plain English
 
 **LinkedIn about**
 
@@ -31,7 +31,7 @@ For when someone asks what I'm working on. Thirty seconds, memorized.
 ## Email signature
 
 > Julian Sassoon  
-> Macro Signal: Deep economics made instant.  
+> lAIzy Trade: Deep economics made instant.  
 > Free report guide: odyssey-jotun.github.io/macro-signal/guide.html
 
 ## Teaser posts
@@ -94,6 +94,6 @@ The brand story, read to camera. About 150 words.
 >
 > You'll know what the economy is doing without hours of research. And the next time a headline hits, you'll know what it means for your money.
 >
-> Sign up free for Macro Signal at the link below, and the AI's read of the next report comes straight to your inbox.
+> Sign up free for lAIzy Trade at the link below, and the AI's read of the next report comes straight to your inbox.
 >
 > [On screen: Deep economics made instant. Student project. Paper trading only. Not investment advice.]
