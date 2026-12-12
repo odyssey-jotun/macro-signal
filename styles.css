@@ -192,6 +192,23 @@ footer ul a:hover{ color: var(--mint); }
 .note p{ color: var(--ink-soft); }
 footer .disclaimer{ flex-basis: 100%; font-size: 0.88rem; color: var(--on-dark-soft); }
 
+/* ---------------- updates log ----------------
+   One card per update, newest first: a mono date line like a terminal
+   timestamp, the title, Julian's paragraphs, and what comes next. */
+.log{ max-width: 760px; margin: 0 auto; display: grid; gap: 26px; }
+.entry{ background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: 28px 34px 26px; }
+.entry-meta{ display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font-size: 0.92rem; color: var(--ink-soft); }
+.entry-meta time{ color: var(--primary); }
+.entry h3{ font-size: clamp(1.3rem, 2.4vw, 1.6rem); margin-bottom: 14px; }
+.entry p{ color: var(--ink-soft); }
+.entry p + p{ margin-top: 14px; }
+.entry a{ color: var(--primary); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.entry a:hover{ color: var(--blue); }
+.entry .entry-next{ display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 9px 16px; border-radius: 999px; background: rgba(69,209,154,0.1); border: 1px solid rgba(69,209,154,0.34); color: var(--ink); font-weight: 700; font-size: 0.95rem; }
+.entry-next svg{ width: 18px; height: 18px; color: var(--primary); flex: none; }
+.log-fine{ text-align: center; font-size: 0.9rem; color: var(--ink-soft); }
+@media (max-width: 600px){ .entry{ padding: 22px 20px 20px; } }
+
 /* ---------------- home hero banner ----------------
    A full-width photo of a busy person checking the news over coffee. On
    laptops the headline sits on a navy scrim over the left side; on

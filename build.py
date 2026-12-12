@@ -716,6 +716,39 @@ BUILD = [
 ]
 
 
+# The log, newest first. Julian's own words from his progress reports to Marc;
+# long openers are split into two sentences, nothing added.
+LOG = [
+    {"date": "2026-12-06", "title": "The architecture and the first basic version",
+     "body": [
+         "I've been working on my project a lot this week. I've made some pretty good forward movement. "
+         "I've designed the overall architecture of the project and built the first basic version of the application.",
+         "I've planned out six different branches of the system. Each one is responsible for analyzing a different aspect of the market. "
+         "I've also designed the infrastructure so that I can gradually build and integrate these branches without having to restructure the entire project later on.",
+         "I now have a working local dashboard and a backend. I've also set up a database and a private GitHub repository. "
+         "I've gone through several rounds of testing and debugging to make sure the foundation is reliable.",
+         "My next step is to start building the economic branch. It will analyze historical and newly released "
+         "<a href=\"guide.html\">economic data</a> using AI. Eventually, I want to build a backtesting system to evaluate whether "
+         "the AI's assessments would have led to profitable trading decisions and compare its performance against more conventional strategies.",
+     ],
+     "next": "the economic branch"},
+]
+
+
+def log_entries():
+    out = []
+    for n, e in enumerate(LOG):
+        y, m, d = (int(x) for x in e["date"].split("-"))
+        body = "\n".join(f"      <p>{p}</p>" for p in e["body"])
+        out.append(f"""    <article class="entry" id="update-{len(LOG) - n}">
+      <p class="entry-meta"><time class="n" datetime="{e['date']}">{MON[m - 1]} {d}, {y}</time><span>Update {len(LOG) - n}</span></p>
+      <h3>{e['title']}</h3>
+{body}
+      <p class="entry-next">{ICONS['clock']}<span>Next up: {e['next']}</span></p>
+    </article>""")
+    return "\n".join(out)
+
+
 def updates():
     t = f"Build Updates: An AI Agent That Trades on Economic Data | {SITE_NAME}"
     d = ("Weekly updates on the AI agent I'm building: what it read in each report, "
@@ -754,9 +787,9 @@ def updates():
     <div class="section-head center">
       <h2>Weekly updates</h2>
     </div>
-    <div class="note">
-      <p>The first update goes up in November 2026, when version one starts reading real data.</p>
-      <p class="small">Every result posted here comes from a paper account with no real money. Paper and backtested results are hypothetical, leave out real fees and slippage, and can't predict future returns. Nothing here is investment advice.</p>
+    <div class="log">
+{log_entries()}
+      <p class="log-fine">Every result here comes from a paper account with no real money. Paper and backtested results are hypothetical, leave out real fees and slippage, and can't predict future returns. Nothing here is investment advice.</p>
     </div>
   </div>
 </section>
